@@ -1,0 +1,7 @@
+{
+  "name": "agent-readiness-check",
+  "description": "Find the traps your AI agent will meet in your own systems and write each one as a test graded on the records.",
+  "version": "1.0.0",
+  "author": { "name": "LayerLens", "url": "https://layerlens.ai" },
+  "license": "MIT"
+}

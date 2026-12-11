@@ -1,0 +1,7 @@
+{
+  "name": "layerlens",
+  "owner": { "name": "LayerLens", "url": "https://layerlens.ai" },
+  "plugins": [
+    { "name": "agent-readiness-check", "source": "./", "description": "Write tests for your AI agent from 7 trap classes found in real runs, graded on the records." }
+  ]
+}
